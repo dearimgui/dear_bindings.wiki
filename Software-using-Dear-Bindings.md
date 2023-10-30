@@ -1,4 +1,7 @@
 Help us complete this list!
 
-**odin-imgui**
+**odin-imgui** (Odin)
 https://gitlab.com/L-4/odin-imgui
+
+**zig_workbench** (Zig)
+https://github.com/DarknessFX/zig_workbench/
