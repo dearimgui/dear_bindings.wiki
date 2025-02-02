@@ -9,3 +9,6 @@ https://github.com/DarknessFX/zig_workbench/
 
 **DearImGuiBindingsNet** (C#)
 https://github.com/DearImGuiBindingsNet/DearImGuiBindingsNet
+
+**jsimgui** (Javascript)
+https://jsr.io/@mori2003/jsimgui
