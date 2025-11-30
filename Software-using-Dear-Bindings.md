@@ -12,3 +12,6 @@ https://github.com/DearImGuiBindingsNet/DearImGuiBindingsNet
 
 **jsimgui** (Javascript)
 https://jsr.io/@mori2003/jsimgui
+
+**Dear Bindings Build** (Dear Bindings-based C bindings for multiple ImGui-related libraries, including ImPlot and ImNodes)
+https://github.com/dinau/dear_bindings_build
