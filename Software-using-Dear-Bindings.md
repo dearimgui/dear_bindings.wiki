@@ -4,6 +4,10 @@ Help us complete this list!
 **odin-imgui** (Odin)
 https://gitlab.com/L-4/odin-imgui
 
+**ruby-imgui** (Ruby)
+https://github.com/vaiorabbit/ruby-imgui
+https://rubygems.org/gems/imgui-bindings/versions/1.0.0
+
 **zig_workbench** (Zig)
 https://github.com/DarknessFX/zig_workbench/
 
